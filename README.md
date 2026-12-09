@@ -33,6 +33,8 @@ Application security, developer tooling, agent workflows, and cloud on Azure. I 
 - **[security-agents](https://github.com/garymike/security-agents)** &middot; sandboxed agents that run dynamic security checks (MCP servers, agent skills) in isolated, egress-gated runtimes
 - **[security-workflows](https://github.com/garymike/security-workflows)** &middot; scanner toolbox images and reusable GitHub Actions workflows behind a hardened supply chain
 - **[skills](https://github.com/garymike/skills)** &middot; my personal Claude Code agent skills
-- **[GT-CS6262-SwarmAzToolkit](https://github.com/garymike/GT-CS6262-SwarmAzToolkit)** &middot; Azure OpenAI setup toolkit I built for a grad security course
+- **[unifi-security-advisor](https://github.com/garymike/unifi-security-advisor)** &middot; desktop app that audits a UniFi network and explains what to fix, all on your own machine
+- **[lineveil](https://github.com/garymike/lineveil)** &middot; 30 KB Windows scanline overlay with zero idle CPU and no screen capture
+- **[FlipDial](https://github.com/garymike/FlipDial)** &middot; self-hosted contact manager for scanned business cards, with a live demo
 
 Open to collaborating on security tooling, automation and AI projects, and audio tooling like VSTs and DAW plugins.
